@@ -1,6 +1,10 @@
 # CamControl
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Open Source](https://img.shields.io/badge/open%20source-sim-brightgreen.svg)](https://github.com/lczz1n/camcontrol)
+
 App de janela para Windows que mostra câmeras IP via RTSP, controla PTZ por ONVIF e detecta movimento, com histórico em CSV e gravação de clipes.
+
+Este projeto é **open source**, sob a licença MIT: qualquer pessoa pode usar, modificar e distribuir.
 
 ## Recursos
 
