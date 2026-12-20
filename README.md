@@ -88,3 +88,12 @@ packaging\build.bat
 ## Licença
 
 MIT.
+
+## Contribuições
+
+Feito por:
+
+- **lczz1n** ([@lczz1n](https://github.com/lczz1n)) — autor e mantenedor
+- **OpenCode** — agente de IA que auxiliou no desenvolvimento (código, testes e documentação)
+
+Sugestões e correções são bem-vindas: abra uma *issue* ou um *pull request*. Veja [CONTRIBUTING.md](CONTRIBUTING.md).
