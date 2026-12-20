@@ -1,0 +1,29 @@
+{
+  "cameras": [
+    {
+      "name": "Camera 1",
+      "rtsp_url": "rtsp://usuario:senha@192.168.1.10:8554/profile1",
+      "onvif_url": "http://192.168.1.10:6688/onvif/device_service",
+      "username": "usuario",
+      "password": "senha",
+      "ptz": true
+    },
+    {
+      "name": "Camera 2",
+      "rtsp_url": "rtsp://usuario:senha@192.168.1.11:8554/sub",
+      "onvif_url": "",
+      "username": "",
+      "password": "",
+      "ptz": false
+    }
+  ],
+  "motion": {
+    "sensitivity": 50,
+    "min_area": 800,
+    "blur": 5,
+    "cooldown_seconds": 3.0
+  },
+  "display_fps": 15,
+  "ptz_step": 0.05,
+  "reconnect_seconds": 5.0
+}
